@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="GD Ex Machina - Web design & development. Creating modern, responsive websites with a focus on user experience and technical excellence.">
+    <title>GD Ex Machina | Web Design & Development</title>
+    <link rel="icon" type="image/png" href="images/icon.png?v=2">
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="site-header">
+        <div class="container header-inner">
+            <a href="index.html" class="logo">
+                <img src="images/logo.png" alt="G.E.M. Designs - GD Ex Machina" class="logo-img">
+            </a>
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation menu">
+                <span class="hamburger"></span>
+                <span class="hamburger"></span>
+                <span class="hamburger"></span>
+            </button>
+            <nav class="main-nav" id="mainNav">
+                <ul>
+                    <li><a href="index.html" class="active">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="projects.html">Projects</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="container hero-content">
+                <h1>GD Ex Machina</h1>
+                <h2>Web Designer/Developer</h2>
+                <p class="hero-statement">Crafting digital experiences that combine technical precision with creative vision.</p>
+                <div class="hero-actions">
+                    <a href="projects.html" class="btn btn-primary">View Projects</a>
+                    <a href="contact.html" class="btn btn-secondary">Get in Touch</a>
+                </div>
+            </div>
+        </section>
+
+        <section class="home-about">
+            <div class="container">
+                <div class="about-name home-founder">
+                    <div class="about-name-image">
+                        <img src="images/aboutme.png" alt="Founder of GD Ex Machina">
+                    </div>
+                    <div class="about-name-text">
+                        <h2>Founder</h2>
+                        <p>My name is <strong>Georgina Msiza</strong> and I'm the founder of GD Ex Machina.</p>
+                        <p>I'm drawn to web development by the balance between logic and creativity — solving real problems through code while crafting digital experiences that feel intuitive and visually engaging.</p>
+                        <p>I build modern websites and applications from the ground up, combining thoughtful design with clean, efficient development. From shaping user journeys and designing interfaces to bringing ideas to life in the browser, my focus is always on creating products that are not only functional, but genuinely enjoyable to use.</p>
+                        <p>I love collaborating with people and businesses who value strong design, seamless user experiences, and well-built technology that makes a meaningful impact.</p>
+                        <a href="about.html" class="btn btn-secondary founder-read-more">Read more</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="services">
+            <div class="container">
+                <h2>What Do I Do?</h2>
+                <div class="services-grid">
+                    <article class="service-card">
+                        <div class="service-icon">◆</div>
+                        <h3>Web Design</h3>
+                        <p>Visually striking, user-centred designs that engage and convert. From concept to pixel-perfect layouts.</p>
+                    </article>
+                    <article class="service-card">
+                        <div class="service-icon">◇</div>
+                        <h3>Web Development</h3>
+                        <p>Clean, performant code built with modern standards. Responsive, accessible, and scalable solutions.</p>
+                    </article>
+                    <article class="service-card">
+                        <div class="service-icon">◈</div>
+                        <h3>UI/UX</h3>
+                        <p>Intuitive interfaces and seamless experiences. Research-driven design that puts users first.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <p>&copy; <span id="year"></span> GD Ex Machina. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
